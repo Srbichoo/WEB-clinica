@@ -1,0 +1,31 @@
+body{
+    background: #3779a2;
+}
+img{
+    width: 220px;
+    height: 220px;
+    float:right;
+    box-shadow: 0px 20px 900px 90px #dfd8d8;
+    margin: 190px 200px 100% 30px;
+    border-radius: 50px;
+}
+button{
+    border: none;
+    background: transparent;
+    width: 250px;
+    height: 30px;
+    margin-top: 100px;
+    margin-left: 500px;
+    text-align: center;
+    color: #00ffff;
+    width: 20%;
+    height: 90px;
+    border-left: 1px solid #00ffff;
+    border-bottom: 1px solid #00ffff;
+}
+h1{
+    color:#d7dcde;
+    margin-top: 200px;
+    margin-left: 570px;
+    
+}
